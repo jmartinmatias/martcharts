@@ -22,7 +22,8 @@
     "mcp:inspect": "npx @modelcontextprotocol/inspector node src/mcp/main.ts",
     "smoke": "node scripts/smoke.ts",
     "mcp:config": "node src/mcp/main.ts --print-config",
-    "docs": "node scripts/docs.ts"
+    "docs": "node scripts/docs.ts",
+    "chartfill": "node scripts/chartfill.mjs"
   },
   "engines": {
     "node": ">=23.6"

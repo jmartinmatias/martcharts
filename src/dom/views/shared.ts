@@ -14,11 +14,13 @@ export const SVG_NS = "http://www.w3.org/2000/svg";
 
 /**
  * Size of a round figure (donut, rings, waffle, sunburst) for the space it has:
- * Fibonacci steps of 144px, 233px from 480px wide, and 377px from 900px wide
- * (an expanded widget, for example).
+ * Fibonacci steps of 144px, 233px from 480px wide, and 377px from 631px wide
+ * (377 + 21 gap + a 233px legend), so the figure and its legend fill the card
+ * instead of leaving empty space on the right. Past 775px (377 + 21 + the
+ * legend's 377px maximum) the pair is centered.
  */
 export function figureSize(width: number): 144 | 233 | 377 {
-  return width >= 900 ? 377 : width >= 480 ? 233 : 144;
+  return width >= 631 ? 377 : width >= 480 ? 233 : 144;
 }
 
 /** Ring thickness that goes with a figure size: 13, 21 or 34px. */

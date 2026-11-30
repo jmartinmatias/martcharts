@@ -35,7 +35,8 @@ export const renderCalendar: ViewRenderer<CalendarView> = (ctx) => {
   const top = 21;
   const gap = 2;
   // The weeks fill the width: cells are square up to 34px tall, then widen, at most to the golden ratio.
-  const room = Math.max(8, Math.floor((ctx.width - left) / weeks) - gap);
+  // Not rounded down: a whole-pixel cell left up to one pixel per week empty on the right (28px on a phone).
+  const room = Math.max(8, (ctx.width - left) / weeks - gap);
   const cellH = Math.min(room, 34);
   const cellW = Math.min(room, Math.floor(cellH * 1.618));
   const width = left + weeks * (cellW + gap);
