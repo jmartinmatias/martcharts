@@ -21,7 +21,10 @@ export const renderKpis: ViewRenderer<KpisView> = (ctx) => {
   const row = (series ? rows[rows.length - 1] : rows[0]) ?? {};
   const before = rows.length > 1 ? (series ? rows[rows.length - 2] : rows[1]) : undefined;
   const strip = html(doc, "div", "fft-stats");
-  const tileWidth = Math.max(89, Math.floor(ctx.width / Math.max(1, items.length)) - 21);
+  // As many columns as the grid's auto-fit gives (tiles at least 144px), so on a phone, where four tiles wrap to two
+  // a row, each sparkline still spans its tile instead of stopping halfway.
+  const columns = Math.max(1, Math.min(items.length, Math.floor(ctx.width / 144)));
+  const tileWidth = Math.max(89, Math.floor(ctx.width / columns) - 21);
   for (const item of items) {
     const field = item.value;
     const tile = html(doc, "div", "fft-stat");

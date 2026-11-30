@@ -29,6 +29,7 @@ npm run dev        # demo gallery at http://localhost:5173; its Playground (head
 npm test           # unit and integration tests
 npm run typecheck
 npm run smoke      # starts the real MCP server and calls it as a client would
+npm run chartfill  # with the dev server running: every chart fills its card, phone to desktop (needs Playwright)
 ```
 
 ## A widget in one object

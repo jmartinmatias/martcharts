@@ -482,7 +482,7 @@ export const BASE_CSS = `
 /* A met target's check mark, beside its percentage in meters and rings, and before Target met under a gauge. */
 .fft-check { flex: none; width: 13px; height: 13px; fill: none; stroke: var(--fft-positive); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
-.fft-donut { display: flex; flex-wrap: wrap; align-items: center; gap: 21px; }
+.fft-donut { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 21px; }
 .fft-donut-figure { position: relative; flex: none; }
 .fft-donut-figure svg { display: block; overflow: visible; }
 .fft-donut-track { fill: none; stroke: var(--fft-grid); }
@@ -509,7 +509,7 @@ export const BASE_CSS = `
 .fft-donut-value { grid-area: value; font-weight: 600; font-variant-numeric: tabular-nums; }
 .fft-donut-share { grid-area: share; text-align: right; font-size: 11px; color: var(--fft-muted); font-variant-numeric: tabular-nums; }
 
-.fft-rings { display: flex; flex-wrap: wrap; align-items: center; gap: 21px; }
+.fft-rings { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 21px; }
 .fft-rings-figure { flex: none; }
 .fft-rings-figure svg { display: block; overflow: visible; }
 .fft-ring { transition: opacity 377ms var(--fft-ease); }
@@ -541,7 +541,7 @@ export const BASE_CSS = `
 .fft-gantt-hit:hover, .fft-gantt-hit:focus-visible { fill: color-mix(in srgb, var(--fft-accent) 6%, transparent); }
 .fft-gantt-today { stroke: var(--fft-accent); stroke-width: 1.5; pointer-events: none; }
 .fft-gantt-today-label { fill: var(--fft-accent); font-size: 11px; font-weight: 600; pointer-events: none; }
-.fft-waffle { display: flex; flex-wrap: wrap; align-items: center; gap: 21px; }
+.fft-waffle { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 21px; }
 .fft-waffle > svg { display: block; flex: none; }
 .fft-waffle-group { transition: opacity 377ms var(--fft-ease); }
 .fft-waffle[data-active] .fft-waffle-group:not([data-active]) { opacity: 0.25; }
